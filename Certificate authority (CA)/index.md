@@ -3,7 +3,7 @@
 
 ## 1. Keyword
 
-**Certificate Authority (CA)** (เซอร์ทิฟิเคต ออธอริตี) - หน่วยงานออกใบรับรองดิจิทัล
+**Certificate Authority (CA)** (เซอร์ทิฟิเคต ออธอริตี)  หน่วยงานออกใบรับรองดิจิทัล
 
 
 ## 2. นิยามตาม CISSP Glossary (ISC2)
@@ -16,11 +16,11 @@
 
 Certificate Authority (CA) หมายถึง หน่วยงานที่ได้รับความไว้วางใจจากผู้ใช้งานให้ทำหน้าที่เป็นผู้มีอำนาจในการออก เพิกถอน และจัดการใบรับรองดิจิทัล เพื่อเชื่อมโยงตัวตนของบุคคลหรือองค์กรเข้ากับกุญแจสาธารณะของบุคคลหรือองค์กรนั้น
 
-Source: [ISC2 – CISSP Student Glossary](https://www.isc2.org/Certifications/CISSP/CISSP-Student-Glossary)
+Source: [ISC2  CISSP Student Glossary](https://www.isc2.org/Certifications/CISSP/CISSPStudentGlossary)
 
 ## 3. นิยามจากแหล่งข้อมูลอื่น
 
-**National Institute of Standards and Technology (NIST) – Computer Security Resource Center**
+**National Institute of Standards and Technology (NIST)  Computer Security Resource Center**
 
 **Original Definition**
 
@@ -30,7 +30,7 @@ Source: [ISC2 – CISSP Student Glossary](https://www.isc2.org/Certifications/CI
 
 Certificate Authority (CA) หมายถึง หน่วยงานที่ได้รับความไว้วางใจให้ทำหน้าที่ออกและเพิกถอนใบรับรองกุญแจสาธารณะ (Public Key Certificate) โดยมีบทบาทสำคัญในการสร้างความน่าเชื่อถือให้กับระบบโครงสร้างพื้นฐานกุญแจสาธารณะ (Public Key Infrastructure: PKI)
 
-Source: [NIST – Certificate Authority (CA)](https://csrc.nist.gov/glossary/term/certificate_authority)
+Source: [NIST  Certificate Authority (CA)](https://csrc.nist.gov/glossary/term/certificate_authority)
 
 ## 4. คำแปลด้วย GenAI (Generative AI)
 
@@ -58,12 +58,12 @@ Certificate Authority (CA) หมายถึง หน่วยงานกล�
 
 ## 6. แหล่งอ้างอิง
 
-1. ISC2, "CISSP Student Glossary – Certificate Authority (CA)." [Online]. Available: https://www.isc2.org/Certifications/CISSP/CISSP-Student-Glossary
+1. ISC2, "CISSP Student Glossary  Certificate Authority (CA)." [Online]. Available: https://www.isc2.org/Certifications/CISSP/CISSPStudentGlossary
 
-2. National Institute of Standards and Technology (NIST), "Certificate Authority (CA) – CSRC Glossary." [Online]. Available: https://csrc.nist.gov/glossary/term/certificate_authority
+2. National Institute of Standards and Technology (NIST), "Certificate Authority (CA)  CSRC Glossary." [Online]. Available: https://csrc.nist.gov/glossary/term/certificateauthority
 
 3. Internet Engineering Task Force (IETF), "Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile," RFC 5280. [Online]. Available: https://www.rfc-editor.org/rfc/rfc5280.html
 
-4. ChatGPT – Generative AI.
+4. ChatGPT  Generative AI.
 
-5. Google Gemini – Generative AI.
+5. Google Gemini  Generative AI.
